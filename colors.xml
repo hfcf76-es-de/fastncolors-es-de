@@ -1,0 +1,76 @@
+<theme>
+
+    <colorScheme name="aquamarine">
+        <variables>
+            <overlayColor>aquamarine</overlayColor>
+        </variables>
+   </colorScheme>
+
+    <colorScheme name="blue">
+        <variables>
+            <overlayColor>blue</overlayColor>
+        </variables>
+   </colorScheme>
+
+     <colorScheme name="dodgerblue">
+        <variables>
+            <overlayColor>dodgerblue</overlayColor>
+        </variables>
+   </colorScheme>
+
+     <colorScheme name="green">
+        <variables>
+            <overlayColor>green</overlayColor>
+        </variables>
+   </colorScheme>
+
+    <colorScheme name="hotpink">
+        <variables>
+            <overlayColor>hotpink</overlayColor>
+        </variables>
+   </colorScheme>
+
+    <colorScheme name="olive">
+        <variables>
+            <overlayColor>olive</overlayColor>
+        </variables>
+   </colorScheme>
+
+    <colorScheme name="purple">
+        <variables>
+            <overlayColor>purple</overlayColor>
+        </variables>
+   </colorScheme>
+
+     <colorScheme name="red">
+        <variables>
+            <overlayColor>red</overlayColor>
+        </variables>
+   </colorScheme>
+
+    <colorScheme name="saddlebrown">
+        <variables>
+            <overlayColor>saddlebrown</overlayColor>
+        </variables>
+   </colorScheme>
+
+     <colorScheme name="skyblue">
+        <variables>
+            <overlayColor>skyblue</overlayColor>
+        </variables>
+   </colorScheme>
+
+    <colorScheme name="tangerine">
+        <variables>
+            <overlayColor>tangerine</overlayColor>
+        </variables>
+   </colorScheme>
+
+     <colorScheme name="violet">
+        <variables>
+            <overlayColor>violet</overlayColor>
+        </variables>
+   </colorScheme>
+
+</theme>
+

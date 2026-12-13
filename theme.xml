@@ -1,0 +1,54 @@
+<theme>
+
+    <variables>
+        <rootpath>./</rootpath>
+    </variables>
+
+    <include>${rootpath}/navigationsounds.xml</include>
+
+    <include>${rootpath}/_inc/systems/metadata-global/_default.xml</include>
+    <include>${rootpath}/_inc/systems/metadata-global/${system.theme}.xml</include>
+ 
+    <include>${rootpath}/colors.xml</include>
+
+     <view name="system">
+           <gameselector name="video-selector">
+                <selection>random</selection>
+           </gameselector>
+     </view>
+
+    <fontSize name="medium">
+        <variables>
+            <fontColor1>DDDDDD</fontColor1>
+            <fontColor2>EEEEEE</fontColor2>
+            <logoColor>logo_light</logoColor>
+        </variables>
+    </fontSize>
+
+    <fontSize name="large">
+        <variables>
+           <fontColor1>333333</fontColor1>
+           <fontColor2>111111</fontColor2>
+           <logoColor>logo_dark</logoColor>
+        </variables>
+    </fontSize>
+
+
+
+    <variant name="simple">
+        <include>${rootpath}/simple_19.5-9.xml</include>
+        <include>${rootpath}/simple_16-9.xml</include>
+        <include>${rootpath}/simple_16-10.xml</include>
+        <include>${rootpath}/simple_4-3.xml</include>
+    </variant>
+
+    <variant name="artwork">
+        <include>${rootpath}/artwork_19.5-9.xml</include>
+        <include>${rootpath}/artwork_16-9.xml</include>
+        <include>${rootpath}/artwork_16-10.xml</include>
+        <include>${rootpath}/artwork_4-3.xml</include>
+    </variant>
+
+
+</theme>
+

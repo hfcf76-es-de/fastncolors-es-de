@@ -1,0 +1,302 @@
+<theme> 
+
+       <aspectRatio name="16:10">
+
+        <view name="system">
+            
+            <image name="systems-background">
+                <pos>0.5 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>1 1</size>
+                <path>${rootpath}/_inc/assets/overlays/${overlayColor}.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>5</zIndex>
+             </image>
+
+            <image name="logo">
+                <pos>0.025 0.035</pos>
+                <origin>0 0</origin>
+                <maxSize>0.15 0.15</maxSize>
+                <path>${rootpath}/_inc/assets/${logoColor}.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>10</zIndex>
+             </image>
+        
+           <text name="system-year">
+                <pos>0.485 0.24</pos>
+                <origin>1 0</origin>
+                <size>0 0</size>
+                <text>${systemReleaseYear}</text>
+                <defaultValue>?</defaultValue>
+			    <horizontalAlignment>right</horizontalAlignment>
+                <lineSpacing>1</lineSpacing>
+                <fontSize>0.038</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <color>${fontColor1}</color>
+                <zIndex>10</zIndex>
+           </text>
+
+            <image name="dot">
+                <pos>0.5 0.253</pos>
+                <origin>0.5 0</origin>
+                <maxSize>0.015 0.015</maxSize>
+                <path>${rootpath}/_inc/assets/dot.webp</path>
+                <color>${fontColor1}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>10</zIndex>
+             </image>
+
+            <text name="system-hardware">
+                <pos>0.515 0.24</pos>
+                <origin>0 0</origin>
+                <size>0 0</size>
+                <text>${systemHardwareType}</text>
+                <defaultValue>?</defaultValue>
+			    <horizontalAlignment>left</horizontalAlignment>
+                <lineSpacing>1</lineSpacing>
+                <fontSize>0.038</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <color>${fontColor1}</color>
+                <zIndex>10</zIndex>
+           </text>
+
+            <text name="game-count">
+                <pos>0.5 0.285</pos>
+                <origin>0.5 0</origin>
+                <size>0 0</size>
+                <systemdata>gamecountGames</systemdata>
+                <fontSize>0.038</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <letterCase>capitalize</letterCase>
+                <lineSpacing>1</lineSpacing>
+                <horizontalAlignment>center</horizontalAlignment>
+                <color>${fontColor1}</color>
+                <zIndex>15</zIndex>
+           </text>
+
+             <carousel name="system-carousel">
+                <pos>0.03 0.9</pos>
+                <size>1 0.375</size>
+                <origin>0 1</origin>
+                <type>vertical</type>
+                <itemHorizontalAlignment>left</itemHorizontalAlignment>
+                <itemSize>1 0</itemSize>
+                <itemScale>1.55</itemScale>
+                <maxItemCount>3</maxItemCount>
+                <fastScrolling>true</fastScrolling>
+                <color>00000000</color>
+                <textColor>${fontColor2}</textColor>
+                <textSelectedColor>${fontColor2}</textSelectedColor>
+                <fontSize>0.05</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <letterCase>capitalize</letterCase>
+                <unfocusedItemOpacity>0.85</unfocusedItemOpacity>
+                <unfocusedItemDimming>0.85</unfocusedItemDimming>
+                <lineSpacing>1</lineSpacing>
+                <zIndex>20</zIndex>
+             </carousel>
+
+        </view>
+
+        <view name="gamelist">
+
+            <image name="games-background">
+                <pos>0.5 0.5</pos>
+                <origin>0.5 0.5</origin>
+                <size>1 1</size>
+               <path>${rootpath}/_inc/assets/overlays/${overlayColor}.webp</path>
+                <interpolation>linear</interpolation>
+                <zIndex>5</zIndex>
+             </image>
+           
+             <text name="system-mame">
+                <pos>0.03 0.0265</pos>
+                <origin>0 0</origin>
+                <size>0 0</size>
+                <text>${systemName}</text>
+                <horizontalAlignment>left</horizontalAlignment>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <fontSize>0.048</fontSize>
+                <letterCase>capitalize</letterCase>
+                <color>${fontColor1}</color>
+                <zIndex>10</zIndex>
+            </text>
+
+             <gamelistinfo name="gamelist-info">
+                <pos>0.03 0.0985</pos>
+                <origin>0 0</origin>
+                <size>w 0</size>
+                <fontSize>0.036</fontSize>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <horizontalAlignment>center</horizontalAlignment>
+                <verticalAlignment>bottom</verticalAlignment>
+                <color>${fontColor1}</color>
+                <zIndex>10</zIndex>
+            </gamelistinfo>
+
+            <video name="game-cover-video">
+                <pos>0.195 0.5</pos>
+                <maxSize>0.35 0.6</maxSize>
+                <origin>0.5 0.5</origin>
+                <imageType>miximage,cover,titlescreen,screenshot</imageType>
+                <defaultImage>${rootpath}/_inc/assets/default_cover.webp</defaultImage>   
+                <imageMaxSize>0.35 0.6</imageMaxSize> 
+                <pillarboxes>false</pillarboxes>
+                <scrollFadeIn>true</scrollFadeIn>
+                <interpolation>linear</interpolation>
+                <delay>2</delay>
+                <zIndex>10</zIndex>
+            </video>
+            
+             <carousel name="game-carousel">
+                <pos>0.403 0.5</pos>
+                <origin>0 0.5</origin>
+                <size>0.58 0.8</size>
+                <type>vertical</type>
+                <maxItemCount>7</maxItemCount>
+                <itemSize>0.48 0</itemSize>
+                <itemScale>1.55</itemScale>
+                <itemHorizontalAlignment>left</itemHorizontalAlignment>
+                <selectedItemMargins>0 0.035</selectedItemMargins>
+                <imageInterpolation>linear</imageInterpolation>
+                <fastScrolling>true</fastScrolling>
+                <color>00000000</color>
+                <textColor>${fontColor2}</textColor>
+                <textSelectedColor>${fontColor2}</textSelectedColor>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <fontSize>0.038</fontSize>
+                <textRelativeScale>1</textRelativeScale>
+                <textHorizontalScrolling>true</textHorizontalScrolling>
+                <lineSpacing>3</lineSpacing>
+                <unfocusedItemOpacity>0.85</unfocusedItemOpacity>
+                <unfocusedItemDimming>0.85</unfocusedItemDimming>
+                <zIndex>15</zIndex>
+              </carousel>
+
+             <datetime name="game-releasedate">
+                <pos>0.46 0.56</pos>
+                <origin>1 0.5</origin>
+                <size>0 0</size>
+                <metadata>releasedate</metadata>
+                <format>%Y</format>
+                <defaultValue>?</defaultValue>
+                <horizontalAlignment>right</horizontalAlignment>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <fontSize>0.034</fontSize>
+                <color>${fontColor1}</color>
+                <zIndex>20</zIndex>
+            </datetime>
+
+             <image name="dot1">
+                <pos>0.47 0.56</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.015 0.015</maxSize>
+                <path>${rootpath}/_inc/assets/dot.webp</path>
+                <color>${fontColor1}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>20</zIndex>
+             </image>
+
+             <text name="rating-text">
+                <pos>0.495 0.56</pos>
+                <origin>0.5 0.5</origin>
+                <size>0 0</size>
+                <metadata>rating</metadata>
+                <defaultValue>?</defaultValue>
+                <horizontalAlignment>center</horizontalAlignment>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <fontSize>0.034</fontSize>
+                <color>${fontColor1}</color>
+                <zIndex>20</zIndex>
+            </text>
+
+             <image name="dot2">
+                <pos>0.52 0.56</pos>
+                <origin>0.5 0.5</origin>
+                <maxSize>0.015 0.015</maxSize>
+                <path>${rootpath}/_inc/assets/dot.webp</path>
+                <color>${fontColor1}</color>
+                <interpolation>linear</interpolation>
+                <zIndex>20</zIndex>
+             </image>
+
+                <text name="game-genre">
+                <pos>0.53 0.56</pos>
+                <origin>0 0.5</origin>
+                <size>0.46 0</size>
+                <metadata>genre</metadata>
+                <container>true</container>
+                <defaultValue>Unknown</defaultValue>
+                <containerType>horizontal</containerType>
+                <horizontalAlignment>left</horizontalAlignment>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <letterCase>capitalize</letterCase>
+                <fontSize>0.034</fontSize>
+                <color>${fontColor1}</color>
+                <zIndex>20</zIndex>
+            </text>
+           
+           <badges name="badges">
+               <pos>0.03 0.875</pos>
+                <size>0.3 0</size>
+                <horizontalAlignment>left</horizontalAlignment>
+                <direction>row</direction>
+                <lines>1</lines>
+                <itemsPerLine>9</itemsPerLine>
+                <itemMargin>-1 .01</itemMargin>
+                <slots>collection, folder, favorite, completed, kidgame, broken, controller, altemulator, manual</slots>
+                <customBadgeIcon badge="collection">${rootpath}/_inc/images/badge-collection.svg</customBadgeIcon>
+                <customBadgeIcon badge="folder">${rootpath}/_inc/images/badge-folder.svg</customBadgeIcon>
+                <customBadgeIcon badge="favorite">${rootpath}/_inc/images/badge-favorite.svg</customBadgeIcon>
+                <customBadgeIcon badge="completed">${rootpath}/_inc/images/badge-completed.svg</customBadgeIcon>
+                <customBadgeIcon badge="kidgame">${rootpath}/_inc/images/badge-kidgame.svg</customBadgeIcon>
+                <customBadgeIcon badge="broken">${rootpath}/_inc/images/badge-broken.svg</customBadgeIcon>
+                <customBadgeIcon badge="controller">${rootpath}/_inc/images/badge-controller.svg</customBadgeIcon>
+                <customBadgeIcon badge="altemulator">${rootpath}/_inc/images/badge-altemulator.svg</customBadgeIcon>
+                <customBadgeIcon badge="manual">${rootpath}/_inc/images/badge-manual.svg</customBadgeIcon>
+                <badgeIconColor>${fontColor1}</badgeIconColor> 
+                <controllerSize>1</controllerSize>
+                <interpolation>linear</interpolation>
+                <zIndex>25</zIndex>
+            </badges>
+
+        </view>
+
+       <view name="system, gamelist">
+
+           <helpsystem name="help">
+                <pos>0.5 0.99</pos>
+                <origin>0.5 1</origin>
+                <textColor>${fontColor1}</textColor>
+                <iconColor>${fontColor1}</iconColor>
+                <fontSize>0.032</fontSize>
+                <letterCase>capitalize</letterCase>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Regular.ttf</fontPath>
+                <iconTextSpacing>0.003</iconTextSpacing>
+                <originDimmed>0.5 1</originDimmed>
+                <posDimmed>0.5 0.99</posDimmed>
+            </helpsystem>
+
+             <clock name="clock">
+                <origin>0 1</origin>
+                <pos>0.905 0.125</pos>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <fontSize>0.048</fontSize>
+                <color>${fontColor1}</color>
+            </clock>
+        
+             <systemstatus name="system-status">
+                <origin>0 1</origin>
+                <pos>0.89 0.075</pos>
+                <textRelativeScale>0.85</textRelativeScale>
+                <entrySpacing>0.001</entrySpacing>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
+                <color>${fontColor1}</color>
+            </systemstatus>
+        
+        </view>
+
+     </aspectRatio>
+
+</theme>
+
