@@ -1,22 +1,23 @@
 ![description](https://github.com/hfcf76-es-de/splashcreens-es-de/blob/main/fastncolors.svg)
 
-Fast 'n Colors (https://github.com/hfcf76-es-de), theme for ES-DE
+# Fast 'n Colors (https://github.com/hfcf76-es-de), theme for ES-DE
 
 Fast 'n Colors) And a simple and quick theme for those who just want to select and play.
 
 Configuration Options
-Theme Aspect Ratios: 16:9, 16:10, 19.5:10 and 4:3
 
-Theme Variants:
+- `Theme Aspect Ratios`: 16:9, 16:10, 19.5:10 and 4:3
+
+- `Theme Variants`:
 
 Simple Backgrounds: just a simple colored background
 
 Artwork Backgrounds: backgrounds with artwork
 
-Theme Color Schemes:
+- `Theme Color Schemes:`
 Aquamarine, Blue, Dodgerblue, Green, Hotpink, Olive, Purple, Red, Saddlebrown, Skyblue, Tangerine, Violet
 
-Font Sizes:
+- `Theme Font Size:`
 
 Medium: Light fonts color
 
