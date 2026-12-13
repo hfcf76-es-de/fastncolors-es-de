@@ -1,4 +1,4 @@
-https://github.com/hfcf76-es-de/splashcreens-es-de/blob/main/fastncolors.svg
+![description]https://github.com/hfcf76-es-de/splashcreens-es-de/blob/main/fastncolors.svg
 
 Fast 'n Colors (https://github.com/hfcf76-es-de), theme for ES-DE
 
