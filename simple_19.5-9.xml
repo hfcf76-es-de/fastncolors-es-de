@@ -155,6 +155,7 @@
                 <size>0.565 0.8</size>
                 <type>vertical</type>
                 <maxItemCount>7</maxItemCount>
+                <imageType>none</imageType>
                 <itemSize>0.48 0</itemSize>
                 <itemScale>1.55</itemScale>
                 <itemHorizontalAlignment>left</itemHorizontalAlignment>
