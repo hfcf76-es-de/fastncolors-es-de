@@ -2,7 +2,7 @@
 
 # Fast 'n Colors (https://github.com/hfcf76-es-de), theme for ES-DE
 
-Fast 'n Colors) And a simple and quick theme for those who just want to select and play.
+Fast 'n Colors, a simple and quick theme inspired on the Conq skin for Kodi media center. For those who just want to select and play.
 
 Configuration Options
 
