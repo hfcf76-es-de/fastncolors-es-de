@@ -151,7 +151,7 @@
                 <origin>0 0</origin>
                 <size>w 0</size>
                 <fontSize>0.036</fontSize>
-                <fontPath>${rootpath}/_inc/fonts/RobotoCondensed-Light.ttf</fontPath>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
                 <horizontalAlignment>center</horizontalAlignment>
                 <verticalAlignment>bottom</verticalAlignment>
                 <color>${fontColor1}</color>
@@ -206,7 +206,7 @@
                 <format>%Y</format>
                 <defaultValue>?</defaultValue>
                 <horizontalAlignment>right</horizontalAlignment>
-                <fontPath>${rootpath}/_inc/fonts/Roboto-Regular.ttf</fontPath>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
                 <fontSize>0.034</fontSize>
                 <color>${fontColor1}</color>
                 <zIndex>25</zIndex>
@@ -229,7 +229,7 @@
                 <metadata>rating</metadata>
                 <defaultValue>?</defaultValue>
                 <horizontalAlignment>center</horizontalAlignment>
-                <fontPath>${rootpath}/_inc/fonts/RobotoCondensed-Regular.ttf</fontPath>
+                <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
                 <fontSize>0.034</fontSize>
                 <color>${fontColor1}</color>
                 <zIndex>25</zIndex>
