@@ -101,7 +101,7 @@
                 <textSelectedColor>${fontColor2}</textSelectedColor>
                 <fontSize>0.05</fontSize>
                 <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
-                <lletterCaseAutoCollections>capitalize</letterCaseAutoCollections>
+                <letterCaseAutoCollections>capitalize</letterCaseAutoCollections>
                 <unfocusedItemOpacity>0.85</unfocusedItemOpacity>
                 <unfocusedItemDimming>0.85</unfocusedItemDimming>
                 <lineSpacing>1</lineSpacing>
