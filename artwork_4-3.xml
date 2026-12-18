@@ -303,16 +303,16 @@
             </helpsystem>
 
              <clock name="clock">
-                <origin>0 1</origin>
-                <pos>0.885 0.125</pos>
+                <origin>1 0</origin>
+                <pos>0.98 0.075</pos>
                 <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
                 <fontSize>0.048</fontSize>
                 <color>${fontColor1}</color>
             </clock>
         
              <systemstatus name="system-status">
-                <origin>0 1</origin>
-                <pos>0.865 0.075</pos>
+                <origin>1 0</origin>
+                <pos>0.98 0.035</pos>
                 <textRelativeScale>0.85</textRelativeScale>
                 <entrySpacing>0.001</entrySpacing>
                 <fontPath>${rootpath}/_inc/fonts/Roboto-Light.ttf</fontPath>
